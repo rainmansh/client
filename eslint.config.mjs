@@ -1,4 +1,4 @@
-import { config } from "@rain-man/eslint-config/react-internal";
+import { config } from "../../eslint/react.mjs";
 
 /** @type {import("eslint").Linter.Config} */
 export default config;
