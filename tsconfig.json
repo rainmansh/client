@@ -1,0 +1,10 @@
+{
+  "extends": "@rain-man/typescript-config/library.json",
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "strictNullChecks": true,
+    "types": ["node"]
+  },
+  "include": ["src"],
+  "exclude": ["node_modules"]
+}
